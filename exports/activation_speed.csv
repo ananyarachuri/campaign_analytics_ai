@@ -1,0 +1,5 @@
+credit_tier,avg_days_to_activate,activations
+prime,22.8,3060
+subprime,22.8,3100
+near_prime,23.0,3049
+super_prime,23.3,3117

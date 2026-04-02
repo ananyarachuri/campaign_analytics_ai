@@ -1,0 +1,262 @@
+{
+  "channel_offer_performance": [
+    {
+      "channel": "digital",
+      "offer_type": "balance_transfer",
+      "total_sent": 4076,
+      "total_responded": 1039,
+      "response_rate_pct": 25.49
+    },
+    {
+      "channel": "email",
+      "offer_type": "balance_transfer",
+      "total_sent": 4184,
+      "total_responded": 1065,
+      "response_rate_pct": 25.45
+    },
+    {
+      "channel": "SMS",
+      "offer_type": "low_APR",
+      "total_sent": 4333,
+      "total_responded": 1082,
+      "response_rate_pct": 24.97
+    },
+    {
+      "channel": "digital",
+      "offer_type": "low_APR",
+      "total_sent": 4101,
+      "total_responded": 1021,
+      "response_rate_pct": 24.9
+    },
+    {
+      "channel": "direct_mail",
+      "offer_type": "cashback",
+      "total_sent": 4044,
+      "total_responded": 1007,
+      "response_rate_pct": 24.9
+    },
+    {
+      "channel": "email",
+      "offer_type": "low_APR",
+      "total_sent": 4169,
+      "total_responded": 1036,
+      "response_rate_pct": 24.85
+    },
+    {
+      "channel": "email",
+      "offer_type": "cashback",
+      "total_sent": 4122,
+      "total_responded": 1022,
+      "response_rate_pct": 24.79
+    },
+    {
+      "channel": "digital",
+      "offer_type": "cashback",
+      "total_sent": 4253,
+      "total_responded": 1036,
+      "response_rate_pct": 24.36
+    },
+    {
+      "channel": "SMS",
+      "offer_type": "balance_transfer",
+      "total_sent": 4179,
+      "total_responded": 1012,
+      "response_rate_pct": 24.22
+    },
+    {
+      "channel": "direct_mail",
+      "offer_type": "balance_transfer",
+      "total_sent": 4185,
+      "total_responded": 1007,
+      "response_rate_pct": 24.06
+    },
+    {
+      "channel": "direct_mail",
+      "offer_type": "low_APR",
+      "total_sent": 4274,
+      "total_responded": 1027,
+      "response_rate_pct": 24.03
+    },
+    {
+      "channel": "SMS",
+      "offer_type": "cashback",
+      "total_sent": 4080,
+      "total_responded": 972,
+      "response_rate_pct": 23.82
+    }
+  ],
+  "spend_lift_by_income": [
+    {
+      "income_band": "100k+",
+      "responded": 0,
+      "avg_spend": 614.79,
+      "customer_count": 9376
+    },
+    {
+      "income_band": "100k+",
+      "responded": 1,
+      "avg_spend": 1079.17,
+      "customer_count": 3108
+    },
+    {
+      "income_band": "30k-60k",
+      "responded": 0,
+      "avg_spend": 593.18,
+      "customer_count": 9571
+    },
+    {
+      "income_band": "30k-60k",
+      "responded": 1,
+      "avg_spend": 1120.8,
+      "customer_count": 3131
+    },
+    {
+      "income_band": "60k-100k",
+      "responded": 0,
+      "avg_spend": 586.74,
+      "customer_count": 9380
+    },
+    {
+      "income_band": "60k-100k",
+      "responded": 1,
+      "avg_spend": 1151.49,
+      "customer_count": 2995
+    },
+    {
+      "income_band": "<30k",
+      "responded": 0,
+      "avg_spend": 611.14,
+      "customer_count": 9347
+    },
+    {
+      "income_band": "<30k",
+      "responded": 1,
+      "avg_spend": 1110.08,
+      "customer_count": 3092
+    }
+  ],
+  "activation_speed_by_tier": [
+    {
+      "credit_tier": "prime",
+      "avg_days_to_activate": 22.8,
+      "activations": 3060
+    },
+    {
+      "credit_tier": "subprime",
+      "avg_days_to_activate": 22.8,
+      "activations": 3100
+    },
+    {
+      "credit_tier": "near_prime",
+      "avg_days_to_activate": 23.0,
+      "activations": 3049
+    },
+    {
+      "credit_tier": "super_prime",
+      "avg_days_to_activate": 23.3,
+      "activations": 3117
+    }
+  ],
+  "top_segments": [
+    {
+      "channel": "email",
+      "offer_type": "cashback",
+      "income_band": "<30k",
+      "credit_tier": "subprime",
+      "total_sent": 252,
+      "responded": 82,
+      "response_rate_pct": 32.54,
+      "avg_spend": 841.04
+    },
+    {
+      "channel": "email",
+      "offer_type": "balance_transfer",
+      "income_band": "<30k",
+      "credit_tier": "subprime",
+      "total_sent": 259,
+      "responded": 80,
+      "response_rate_pct": 30.89,
+      "avg_spend": 681.05
+    },
+    {
+      "channel": "digital",
+      "offer_type": "cashback",
+      "income_band": "30k-60k",
+      "credit_tier": "super_prime",
+      "total_sent": 275,
+      "responded": 84,
+      "response_rate_pct": 30.55,
+      "avg_spend": 671.58
+    },
+    {
+      "channel": "digital",
+      "offer_type": "balance_transfer",
+      "income_band": "<30k",
+      "credit_tier": "prime",
+      "total_sent": 269,
+      "responded": 82,
+      "response_rate_pct": 30.48,
+      "avg_spend": 684.96
+    },
+    {
+      "channel": "direct_mail",
+      "offer_type": "balance_transfer",
+      "income_band": "60k-100k",
+      "credit_tier": "prime",
+      "total_sent": 235,
+      "responded": 71,
+      "response_rate_pct": 30.21,
+      "avg_spend": 755.88
+    },
+    {
+      "channel": "email",
+      "offer_type": "low_APR",
+      "income_band": "60k-100k",
+      "credit_tier": "subprime",
+      "total_sent": 260,
+      "responded": 78,
+      "response_rate_pct": 30.0,
+      "avg_spend": 719.73
+    },
+    {
+      "channel": "direct_mail",
+      "offer_type": "cashback",
+      "income_band": "30k-60k",
+      "credit_tier": "prime",
+      "total_sent": 264,
+      "responded": 79,
+      "response_rate_pct": 29.92,
+      "avg_spend": 826.07
+    },
+    {
+      "channel": "direct_mail",
+      "offer_type": "cashback",
+      "income_band": "100k+",
+      "credit_tier": "prime",
+      "total_sent": 241,
+      "responded": 72,
+      "response_rate_pct": 29.88,
+      "avg_spend": 775.22
+    },
+    {
+      "channel": "digital",
+      "offer_type": "low_APR",
+      "income_band": "100k+",
+      "credit_tier": "super_prime",
+      "total_sent": 249,
+      "responded": 74,
+      "response_rate_pct": 29.72,
+      "avg_spend": 730.25
+    },
+    {
+      "channel": "digital",
+      "offer_type": "balance_transfer",
+      "income_band": "100k+",
+      "credit_tier": "prime",
+      "total_sent": 241,
+      "responded": 71,
+      "response_rate_pct": 29.46,
+      "avg_spend": 755.91
+    }
+  ]
+}

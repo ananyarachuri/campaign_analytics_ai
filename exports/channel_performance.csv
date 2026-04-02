@@ -1,0 +1,13 @@
+channel,offer_type,total_sent,total_responded,response_rate_pct
+digital,balance_transfer,4076,1039,25.49
+email,balance_transfer,4184,1065,25.45
+SMS,low_APR,4333,1082,24.97
+digital,low_APR,4101,1021,24.9
+direct_mail,cashback,4044,1007,24.9
+email,low_APR,4169,1036,24.85
+email,cashback,4122,1022,24.79
+digital,cashback,4253,1036,24.36
+SMS,balance_transfer,4179,1012,24.22
+direct_mail,balance_transfer,4185,1007,24.06
+direct_mail,low_APR,4274,1027,24.03
+SMS,cashback,4080,972,23.82

@@ -1,0 +1,11 @@
+channel,offer_type,income_band,credit_tier,total_sent,responded,response_rate_pct,avg_spend
+email,cashback,<30k,subprime,252,82,32.54,841.04
+email,balance_transfer,<30k,subprime,259,80,30.89,681.05
+digital,cashback,30k-60k,super_prime,275,84,30.55,671.58
+digital,balance_transfer,<30k,prime,269,82,30.48,684.96
+direct_mail,balance_transfer,60k-100k,prime,235,71,30.21,755.88
+email,low_APR,60k-100k,subprime,260,78,30.0,719.73
+direct_mail,cashback,30k-60k,prime,264,79,29.92,826.07
+direct_mail,cashback,100k+,prime,241,72,29.88,775.22
+digital,low_APR,100k+,super_prime,249,74,29.72,730.25
+digital,balance_transfer,100k+,prime,241,71,29.46,755.91
