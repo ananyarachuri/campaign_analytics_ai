@@ -1,0 +1,13 @@
+venv/
+venv311/
+__pycache__/
+*.pyc
+.env
+*.env
+campaign.db
+.DS_Store
+._*
+.ipynb_checkpoints/
+*.twb
+*.twbx
+*.hyper
